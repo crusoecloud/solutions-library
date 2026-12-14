@@ -2,6 +2,12 @@
 
 This example runs a two-node, 16-GPU pre-training job for Meta's Llama 3.1 8B model using [TorchTitan](https://github.com/crusoecloud/torchtitan) on Crusoe Managed Kubernetes, orchestrated via the [Kubeflow Training Operator](https://github.com/kubeflow/training-operator) `PyTorchJob` CRD. The intention is to make it simple to run TorchTitan benchmarking directly on a Crusoe Managed Kubernetes cluster without having to set up any Slurm capabilities (the standard TorchTitan examples are all Slurm-based). The job can easily be adapted to run on larger models such as Llama 3.1 70B (although the size of GPU cluster available to you will dictate your choice here).
 
+## Prerequisites
+
+- Crusoe Managed Kubernetes cluster with a nodepool containing one or more Hopper or Blackwell GPU nodes
+- Kubeflow training operator V1 installed
+- A storage class created on the CMK cluster
+
 ## Quick Start
 
 1. Set up the prerequisites: A Crusoe Managed Kubernetes cluster with a nodepool containing one or more Hopper or Blackwell GPU nodes, Kubeflow training operator V1 and (optionally) CSI for shared disk and a storage class installed.

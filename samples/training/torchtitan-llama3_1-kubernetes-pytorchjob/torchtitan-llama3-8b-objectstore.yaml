@@ -223,9 +223,9 @@ spec:
             - name: LD_LIBRARY_PATH
               value: "/usr/local/cuda/lib64:/opt/hpcx/nccl_rdma_sharp_plugin/lib:/opt/hpcx/ucc/lib/ucc:/opt/hpcx/ucc/lib:/opt/hpcx/ucx/lib/ucx:/opt/hpcx/ucx/lib:/opt/hpcx/sharp/lib:/opt/hpcx/hcoll/lib:/opt/hpcx/ompi/lib:/usr/local/nvidia/lib"
             - name: AWS_ACCESS_KEY_ID
-              value: "CKIAQGQ1JYJLR24V9N8N"
+              value: "<YOUR S3 ACCESS KEY ID HERE>"
             - name: AWS_SECRET_ACCESS_KEY
-              value: "civP6SOwWV70+hvSBwd1/piyqWvArdQdY+GLRyOY"
+              value: "<YOUR S3 SECRET ACCESS KEY HERE>
             - name: S3_ENDPOINT_URL
               value: "https://object.eu-iceland1-a.crusoecloudcompute.com"
             resources:
